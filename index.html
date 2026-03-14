@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minoshi Kavindi | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="background-glow" aria-hidden="true"></div>
+  <div class="background-particles" aria-hidden="true"></div>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Minoshi Kavindi portfolio">Minoshi K.</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#home" class="nav-item active">Home</a>
+        <a href="#about" class="nav-item">About</a>
+        <a href="#skills" class="nav-item">Skills</a>
+        <a href="#projects" class="nav-item">Projects</a>
+        <a href="#education" class="nav-item">Education</a>
+        <a href="#contact" class="nav-item">Contact</a>
+      </nav>
+      <button class="mobile-toggle" aria-label="Toggle navigation" id="navToggle">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid" data-aos="fade-up">
+        <div class="hero-content">
+          <p class="eyebrow">Developer Portfolio</p>
+          <h1>Hi, I’m <span>Minoshi Kavindi</span></h1>
+          <h2 class="typing" id="typing-text"></h2>
+          <p class="intro">BSc in Information Systems Undergraduate based in Homagama, Sri Lanka. I build modern web experiences and explore AI, Quantum Computing, and VR.</p>
+          <div class="btn-group">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-secondary">Contact</a>
+          </div>
+        </div>
+        <div class="hero-image" data-aos="zoom-in">
+          <img src="ProfilePhoto.jpeg" alt="Profile photo of Minoshi Kavindi" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about" data-aos="fade-up">
+      <div class="container">
+        <div class="section-header">
+          <h3>About Me</h3>
+          <p>Professional introduction</p>
+        </div>
+        <p>I am a BSc in Information Systems undergraduate at the University of Colombo School of Computing. I am a technology enthusiast interested in modern fields such as Quantum Computing, Artificial Intelligence, and Virtual Reality. I enjoy exploring new technologies and building projects. My long-term goal is to become a researcher in advanced computing fields.</p>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills" data-aos="fade-up">
+      <div class="container">
+        <div class="section-header">
+          <h3>Skills</h3>
+          <p>Technical expertise</p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card" data-skill="90">
+            <h4>Python</h4>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-card" data-skill="75">
+            <h4>C</h4>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-card" data-skill="95">
+            <h4>HTML</h4>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-card" data-skill="90">
+            <h4>CSS</h4>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-card" data-skill="80">
+            <h4>SQL</h4>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+          <div class="skill-card" data-skill="85">
+            <h4>Git / GitHub / VS Code</h4>
+            <div class="skill-bar"><div class="skill-fill"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects" data-aos="fade-up">
+      <div class="container">
+        <div class="section-header">
+          <h3>Projects</h3>
+          <p>Recent work</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-info">
+              <h4>Vibe Coding</h4>
+              <p>In this project I used several AI tools to generate programs and web pages. The goal of the project was to explore AI-assisted development and understand how modern AI tools can help developers build applications faster.</p>
+              <p class="tech">HTML • CSS • Python</p>
+            </div>
+            <a class="btn btn-tertiary" href="https://github.com/osadavimukthi/Vibe_Coding.git" target="_blank" rel="noopener">GitHub Repo</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section education" id="education" data-aos="fade-up">
+      <div class="container">
+        <div class="section-header">
+          <h3>Education</h3>
+          <p>Academic timeline</p>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="timeline-dot"></span>
+            <div>
+              <h4>University of Colombo School of Computing</h4>
+              <p>BSc in Information Systems (Undergraduate)</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-dot"></span>
+            <div>
+              <h4>Devi Balika Vidyalaya, Colombo 08</h4>
+              <p>A/L Technology Stream (2023 – 2025)</p>
+              <p>Subjects: Bio Systems Technology, Science For Technology, ICT</p>
+              <p>Result: 2A passes, 1B pass</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-dot"></span>
+            <div>
+              <h4>Ananda Balika Vidyalaya, Colombo 10</h4>
+              <p>G.C.E Ordinary Level (2016 – 2022)</p>
+              <p>Result: 7A passes, 2B passes</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-dot"></span>
+            <div>
+              <h4>Oruvala Kanishta Vidyalaya</h4>
+              <p>Primary Education (2011 – 2015)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" data-aos="fade-up">
+      <div class="container">
+        <div class="section-header">
+          <h3>Contact</h3>
+          <p>Let's connect</p>
+        </div>
+        <div class="contact-grid">
+          <a href="mailto:minoshikavindi49@gmail.com" class="contact-card">
+            <span>✉</span>
+            <h4>Email</h4>
+            <p>minoshikavindi49@gmail.com</p>
+          </a>
+          <a href="https://github.com/minoshikavindi" target="_blank" rel="noopener" class="contact-card">
+            <span>🐙</span>
+            <h4>GitHub</h4>
+            <p>github.com/minoshikavindi</p>
+          </a>
+          <a href="https://www.linkedin.com/in/minoshi-kavindi-3724663b3" target="_blank" rel="noopener" class="contact-card">
+            <span>🔗</span>
+            <h4>LinkedIn</h4>
+            <p>linkedin.com/in/minoshi-kavindi-3724663b3</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" data-aos="fade-up">
+    <div class="container footer-grid">
+      <p>© 2026 Minoshi Kavindi. Designed for modern software engineering portfolios.</p>
+      <div class="social-icons">
+        <a href="https://github.com/minoshikavindi" target="_blank" rel="noopener" aria-label="GitHub">🐙</a>
+        <a href="https://www.linkedin.com/in/minoshi-kavindi-3724663b3" target="_blank" rel="noopener" aria-label="LinkedIn">🔗</a>
+        <a href="mailto:minoshikavindi49@gmail.com" aria-label="Email">✉</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
